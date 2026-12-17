@@ -77,8 +77,8 @@
   <rect x="128" y="139" width="230" height="9" rx="3" fill="url(#barTicks)" />
 
   <text x="128" y="170" class="mono stat-title">CHM <tspan class="stat-sub">// FOLLOWERS</tspan></text>
-  <text x="438" y="170" text-anchor="end" class="mono stat-val">55<tspan fill="#757c9c">/99</tspan></text>
+  <text x="438" y="170" text-anchor="end" class="mono stat-val">56<tspan fill="#757c9c">/99</tspan></text>
   <rect x="128" y="176" width="230" height="9" rx="3" fill="#31344a" />
-  <rect x="128" y="176" width="128" height="9" rx="3" fill="#f1fa8c" class="anim-bar" filter="url(#glow)" />
+  <rect x="128" y="176" width="130" height="9" rx="3" fill="#f1fa8c" class="anim-bar" filter="url(#glow)" />
   <rect x="128" y="176" width="230" height="9" rx="3" fill="url(#barTicks)" />
 </svg>
